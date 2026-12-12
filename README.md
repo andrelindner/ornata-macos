@@ -7,6 +7,8 @@ Apple Silicon and macOS 26 (Tahoe), where it was developed and tested.
 **Download:** ready-made DMG and PKG builds are on the
 [Releases page](https://github.com/andrelindner/ornata-macos/releases/latest).
 
+![The main window: the keyboard with its colors, the devices, profiles and macros in the sidebar](docs/screenshots/keyboard.png)
+
 ## Why this exists
 
 Razer **Synapse 4 for Mac does not support the Ornata Chroma**. Synapse loads a
@@ -118,6 +120,8 @@ Open **Settings…** from the menu-bar (tray) menu, the app menu (⌘,) or
 **Settings** at the bottom of the sidebar. The app saves them in
 `~/Library/Application Support/Ornata Lighting/settings.json`.
 
+<img src="docs/screenshots/settings.png" width="420" alt="The settings window, tab General">
+
 **General**
 
 - **Start at login** registers the app as a macOS login item. The line below
@@ -164,6 +168,8 @@ Open **Settings…** from the menu-bar (tray) menu, the app menu (⌘,) or
 The Ornata Chroma can't store or run macros itself. On Windows, Razer Synapse
 plays them in software, and the Fn layer (Fn+F9 "M" included) never reaches the
 Mac. So Ornata Lighting plays them.
+
+![A macro: shortcut Ctrl+F+G, repeated until the shortcut is pressed again, three keys and two clicks on a timeline](docs/screenshots/macros.png)
 
 - **Several macros**, each with its own **shortcut**: one to three keys plus
   Ctrl, Alt, Shift or Cmd, for example Ctrl+F+G. Add them with the **+** next to
